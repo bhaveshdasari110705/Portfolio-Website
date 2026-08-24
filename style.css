@@ -1,6 +1,4 @@
-/* =================================================
-   CSS Variables & Warm Minimalist Theme Setup
-   ================================================= */
+/* CSS Variables & Warm Minimalist Theme Setup  */
 :root {
   --bg-primary: #fbf9f5;        /* Soft warm cream parchment */
   --bg-secondary: #f4efe6;      /* Slightly deeper warm tone for cards */
@@ -19,9 +17,7 @@
   --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* =================================================
-   Base & Reset Styles
-   ================================================= */
+/* Base & Reset Styles*/
 *,
 *::before,
 *::after {
@@ -60,9 +56,8 @@ ul {
   list-style: none;
 }
 
-/* =================================================
-   Keyframe Animations
-   ================================================= */
+/* 
+   Keyframe Animations */
 @keyframes fadeIn {
   from {
     opacity: 0;
