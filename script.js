@@ -1,5 +1,37 @@
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Mobile Navigation Toggle
+ const togglebtn = document.getElementById('theme-toggle');
+const currentTheme = localStorage.getItem('theme');
+
+// 1. Function to update the button's icon based on the theme
+function updateIcon(theme) {
+  if (theme === 'dark') {
+    togglebtn.textContent = '🌙'; 
+  } else {
+    togglebtn.textContent = '☀️'; 
+  }
+}
+
+// 2. Check saved theme on load and set the correct icon
+if (currentTheme) {
+  document.documentElement.setAttribute('data-theme', currentTheme);
+  updateIcon(currentTheme);
+}
+
+// 3. Listen for clicks and swap both theme and icon
+togglebtn.addEventListener('click', () => {
+  let theme = document.documentElement.getAttribute('data-theme');
+  
+  if (theme === 'dark') {
+    document.documentElement.setAttribute('data-theme', 'light');
+    localStorage.setItem('theme', 'light');  
+    updateIcon('light');
+  } else {
+    document.documentElement.setAttribute('data-theme', 'dark');
+    localStorage.setItem('theme', 'dark'); 
+    updateIcon('dark');
+  }
+});
   const navToggle = document.getElementById('navToggle');
   const navMenu = document.getElementById('navMenu');
 

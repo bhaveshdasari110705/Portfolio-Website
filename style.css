@@ -15,6 +15,8 @@
   --error: #b91c1c;
   --transition-fast: 0.2s ease;
   --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  --bg-color: #ffffff;
+  --text-color: #000000;
 }
 
 /* Base & Reset Styles*/
@@ -33,6 +35,19 @@ html {
   color-scheme: light;
 }
 
+[data-theme="dark"]{
+  --bg-color:#bdb8b8;
+  --text-color:#141313;
+
+}
+#theme-toggle{
+  background-color: #fcfafa;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+
+}
+
 body {
   font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background-color: var(--bg-primary);
@@ -45,6 +60,11 @@ body {
     radial-gradient(circle at 15% 15%, rgba(194, 65, 12, 0.03) 0%, transparent 45%),
     radial-gradient(circle at 85% 85%, rgba(3, 105, 161, 0.03) 0%, transparent 45%);
   background-attachment: fixed;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  
+  /* Optional: Adds a smooth fade when you click the toggle */
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 a {
