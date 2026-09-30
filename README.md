@@ -1,6 +1,6 @@
 # Bhavesh Dasari | Professional Portfolio
 
-> **Live Application:** [View Portfolio](https://bhavesh12662.github.io/)
+> **Live Application:** [View Portfolio](https://portfolio-website-one-nu-28.vercel.app/)
 
 ## Overview
 
